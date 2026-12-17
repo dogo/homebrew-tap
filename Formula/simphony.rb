@@ -1,8 +1,8 @@
 class Simphony < Formula
   desc "Orchestrate your Swift Testing tests across Apple simulator runtimes"
   homepage "https://github.com/dogo/Simphony"
-  url "https://github.com/dogo/Simphony/releases/download/v0.1.1/simphony-0.1.1-macos-universal.tar.gz"
-  sha256 "c500832cf46331d46d337774c8fc1ec7af91f33b242de3ba95eb304273ac72c6"
+  url "https://github.com/dogo/Simphony/releases/download/v0.1.2/simphony-0.1.2-macos-universal.tar.gz"
+  sha256 "8e3308bf9f614f6d8ff33e47d667522d516d7c8e92b7499aa944da3014ec006e"
   license "MIT"
 
   depends_on :macos
@@ -13,6 +13,6 @@ class Simphony < Formula
   end
 
   test do
-    assert_match "0.1.1", shell_output("#{bin}/simphony --version")
+    assert_match "0.1.2", shell_output("#{bin}/simphony --version")
   end
 end
